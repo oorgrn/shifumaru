@@ -55,8 +55,8 @@
 
 - スタッフ希望をもとにしたシフト案の作成、人員不足の確認、スタッフへの公開
 
-<img width="902" height="392" alt="スクリーンショット 2026-11-24 151221" src="https://github.com/user-attachments/assets/a04d5911-061b-4bfa-abb5-786601fe5ee2" />
 <img width="904" height="434" alt="スクリーンショット 2026-11-24 151149" src="https://github.com/user-attachments/assets/d464bc9f-22fa-4f6c-b2f8-533014015d07" />
+<img width="902" height="392" alt="スクリーンショット 2026-11-24 151221" src="https://github.com/user-attachments/assets/a04d5911-061b-4bfa-abb5-786601fe5ee2" />
 
 
 ## 設計図
