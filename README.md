@@ -19,10 +19,10 @@
 - スタッフ・管理者のログイン
 <img width="311" height="338" alt="スクリーンショット 2026-11-24 133236" src="https://github.com/user-attachments/assets/c6bda8d9-2c49-4da2-955b-459b56debb92" />
 
--管理者画面
+- 管理者画面
 <img width="274" height="410" alt="スクリーンショット 2026-11-23 172125" src="https://github.com/user-attachments/assets/4c06cd86-2499-4e85-8be3-a51c2c9efc7f" />
 
--スタッフ画面
+- スタッフ画面
 <img width="223" height="245" alt="スクリーンショット 2026-11-23 172310" src="https://github.com/user-attachments/assets/b2aad632-e693-4878-adb8-dcb505ee4200" />
 
 - スタッフ情報の登録と管理
