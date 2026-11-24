@@ -19,28 +19,36 @@
 - スタッフ・管理者のログイン
 <img width="311" height="338" alt="スクリーンショット 2026-11-24 133236" src="https://github.com/user-attachments/assets/c6bda8d9-2c49-4da2-955b-459b56debb92" />
 
+
 - 管理者画面
 <img width="274" height="410" alt="スクリーンショット 2026-11-23 172125" src="https://github.com/user-attachments/assets/4c06cd86-2499-4e85-8be3-a51c2c9efc7f" />
 
+
 - スタッフ画面
 <img width="223" height="245" alt="スクリーンショット 2026-11-23 172310" src="https://github.com/user-attachments/assets/b2aad632-e693-4878-adb8-dcb505ee4200" />
+
 
 - スタッフ情報の登録と管理
 <img width="182" height="230" alt="スクリーンショット 2026-11-24 134247" src="https://github.com/user-attachments/assets/24c9d513-665e-4ce3-aad1-0dab96fe4364" />
 <img width="295" height="317" alt="スクリーンショット 2026-11-23 171803" src="https://github.com/user-attachments/assets/c0c31094-3e32-44ed-9a75-c4e7b153b1f3" />
 
+
 - シフト希望の受付期間設定
 <img width="247" height="224" alt="スクリーンショット 2026-11-23 172013" src="https://github.com/user-attachments/assets/c2b2b027-2f16-41a3-bba7-c1349a8f1264" />
+
 
 - スタッフによる勤務希望の提出
 <img width="389" height="370" alt="スクリーンショット 2026-11-23 191205" src="https://github.com/user-attachments/assets/6cd07b5f-2f78-4678-a259-612c3bfc6a6e" />
 
+
 - 日付・時間帯ごとの必要人数の設定
 <img width="552" height="403" alt="スクリーンショット 2026-11-23 171520" src="https://github.com/user-attachments/assets/ab955dbb-e6b7-4d0d-8b93-aa7a57758b43" />
+
 
 - スタッフ希望をもとにしたシフト案の作成、人員不足の確認、スタッフへの公開
 <img width="902" height="409" alt="スクリーンショット 2026-11-24 004117" src="https://github.com/user-attachments/assets/172d2f8d-7bb2-4782-a639-4461422f2397" />
 <img width="924" height="380" alt="スクリーンショット 2026-11-24 004333" src="https://github.com/user-attachments/assets/19484bd2-f48c-44e3-8f84-a835ac309002" />
+
 
 ## 使用技術
 
