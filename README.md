@@ -1,88 +1,87 @@
 # シフマル
 
-シフト希望の提出から勤務表の作成・公開までを管理するWebアプリです。
-スタッフと管理者が、それぞれの役割に応じてシフト業務を行えるように開発しています。
+## 1. 作品概要
 
-## 主な機能
+シフマルは、スタッフがシフト希望を提出し、管理者が勤務表を作成・調整・公開するWebアプリです。
 
-- スタッフ・管理者のログイン
-- スタッフ情報の登録と管理
-- シフト希望の受付期間設定
-- スタッフによる勤務希望の提出
-- 日付・時間帯ごとの必要人数の設定
-- スタッフ希望をもとにしたシフト案の作成
-- 人員不足の確認
-- シフト案の調整、確定、スタッフへの公開
-- スタッフによる確定済みシフトの確認
+## 2. 開発背景・目的
 
-## 画面
+前職で、特定のスタッフに勤務が偏ることや、連勤が続くこと、勤務日と休みのバランスが悪いことへの声を聞きました。
 
-- スタッフ・管理者のログイン
+こうした声を減らし、スタッフの希望と必要人数を確認しながら、勤務の偏りや連勤・休みのバランスを考慮して勤務表を作成・調整できるようにしたいと考え、シフマルを開発しました。
 
-<img width="311" height="338" alt="スクリーンショット 2026-11-24 133236" src="https://github.com/user-attachments/assets/c6bda8d9-2c49-4da2-955b-459b56debb92" />
+## 3. 主な機能
 
+### スタッフ・管理者のアカウント管理
+- スタッフと管理者が、それぞれのアカウントでログイン
+- 管理者によるスタッフの登録・一覧表示・削除
 
-- 管理者画面
+### シフト希望の受付と提出
+- 管理者が希望の受付期間と締切を設定
+- スタッフが受付期間中の日付ごとに希望を提出
+- 希望内容は「休み」「終日勤務可能」「時間指定」から選択
+- 時間指定では、勤務可能な開始時刻と終了時刻を入力
 
-<img width="274" height="410" alt="スクリーンショット 2026-11-23 172125" src="https://github.com/user-attachments/assets/4c06cd86-2499-4e85-8be3-a51c2c9efc7f" />
+### 日付・時間帯ごとの必要人数の設定
+- 受付期間の日付を一覧で表示し、曜日を確認しながら設定
+- 日ごとに勤務時間帯、必要なスタッフ数、必要なリーダー数を登録
+- 設営日などのメモや、通常と異なる勤務時間帯も設定
 
+### シフト案の作成と調整
+- スタッフの希望と必要人数をもとに、期間内のシフト案を作成
+- 作成した勤務の追加・変更・削除を管理者が調整
+- 設定した時間帯ごとに人員の過不足を確認
 
-- スタッフ画面
+### シフトの確定・公開
+- 管理者がシフト案を確定して公開
+- スタッフが確定済みの勤務表を確認
 
-<img width="223" height="245" alt="スクリーンショット 2026-11-23 172310" src="https://github.com/user-attachments/assets/b2aad632-e693-4878-adb8-dcb505ee4200" />
+## 画面イメージ
 
-
-- スタッフ情報の登録と管理
-
-<img width="182" height="230" alt="スクリーンショット 2026-11-24 134247" src="https://github.com/user-attachments/assets/24c9d513-665e-4ce3-aad1-0dab96fe4364" />
-<img width="295" height="317" alt="スクリーンショット 2026-11-23 171803" src="https://github.com/user-attachments/assets/c0c31094-3e32-44ed-9a75-c4e7b153b1f3" />
-
-
-- シフト希望の受付期間設定
-
-<img width="247" height="224" alt="スクリーンショット 2026-11-23 172013" src="https://github.com/user-attachments/assets/c2b2b027-2f16-41a3-bba7-c1349a8f1264" />
-
-
-- スタッフによる勤務希望の提出
-
-<img width="389" height="370" alt="スクリーンショット 2026-11-23 191205" src="https://github.com/user-attachments/assets/6cd07b5f-2f78-4678-a259-612c3bfc6a6e" />
+### スタッフの希望入力
+<img width="389" height="370" alt="スクリーンショット 2026-11-23 191205" src="https://github.com/user-attachments/assets/65c0fd6e-08cd-4c6d-9c2e-fb6f343c23e8" />
 
 
-- 日付・時間帯ごとの必要人数の設定
-
-<img width="552" height="403" alt="スクリーンショット 2026-11-23 171520" src="https://github.com/user-attachments/assets/ab955dbb-e6b7-4d0d-8b93-aa7a57758b43" />
-
-
-- スタッフ希望をもとにしたシフト案の作成、人員不足の確認、スタッフへの公開
-
-<img width="904" height="434" alt="スクリーンショット 2026-11-24 151149" src="https://github.com/user-attachments/assets/d464bc9f-22fa-4f6c-b2f8-533014015d07" />
-<img width="902" height="392" alt="スクリーンショット 2026-11-24 151221" src="https://github.com/user-attachments/assets/a04d5911-061b-4bfa-abb5-786601fe5ee2" />
+### 必要人数の設定
+<img width="552" height="403" alt="スクリーンショット 2026-11-23 171520" src="https://github.com/user-attachments/assets/8fc1298c-e7ab-4987-a829-61e2ec2a6cae" />
 
 
-## 設計図
+### 作成したシフト案
+<img width="904" height="434" alt="スクリーンショット 2026-11-24 151149" src="https://github.com/user-attachments/assets/52613c7d-0474-49ef-aa37-1f4c59d6707d" />
+<img width="902" height="392" alt="スクリーンショット 2026-11-24 151221" src="https://github.com/user-attachments/assets/c4c5f6ee-fcb8-4288-b411-42abbf83b861" />
 
-<img width="2440" height="2596" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/9f0b939d-daa0-4f81-a262-da2bccd68984" />
 
-## 使用技術
+## 4. 開発環境・使用技術
 
-- Java 21
-- Jakarta Servlet / JSP
-- Apache Tomcat 11
-- Maven
-- H2 Database
-- HTML / CSS / JavaScript
+- 言語：Java 21
+- Web：Jakarta Servlet、JSP
+- データベース：H2 Database
+- ビルド管理：Maven
+- 実行環境：Apache Tomcat 11
+- 画面：HTML、CSS、JavaScript
+- 開発ツール：Eclipse、Git、GitHub
 
-## 起動方法
+## 5. 工夫した点・動作確認
+
+固定の勤務区分だけでは表しにくい人員配置に対応するため、日ごとに時間帯と必要人数を設定できるようにしました。設営日など通常と異なる勤務時間にも、個別の設定で対応します。
+
+EclipseとTomcatを使い、希望の登録・保存、シフト案の作成、管理者による調整、確定後の表示を画面上で確認しました。
+
+## 6. AIの活用
+
+ChatGPTを、JavaやJSPの学習、エラー原因の調査、コード案の検討に利用しました。勤務に関する要件は利用イメージに合わせて整理し、AIには主に実装方法やエラーへの対応を相談しました。提案されたコードはEclipseに反映し、Tomcatで動作を確認しながら調整しました。
+
+## 今後の実装予定
+
+- スタッフごとの勤務日数・勤務時間の偏りを確認し、調整しやすくする
+- 連勤日数や休みの間隔に偏りがある場合の注意表示
+- 月間の勤務表を見やすく表示する画面の改善
+
+## ローカルでの起動方法
 
 1. JDK 21、Eclipse、Apache Tomcat 11を用意します。
-2. Eclipseで `pom.xml` を含むMavenプロジェクトを読み込みます。
+2. `shifumaru` フォルダーを、Eclipseの「既存 Maven プロジェクト」として読み込みます。
 3. プロジェクトをTomcat 11で実行します。
 4. ブラウザーで `http://localhost:8080/shifumaru/` を開きます。
 
-## データベース
-
-開発環境ではH2 Databaseを使用します。データベースは実行するパソコン内に保存されます。
-
-## 開発状況
-
-個人開発として、シフト希望の管理と勤務表作成機能を開発しています。
+H2 Databaseはローカル環境で使用します。
