@@ -59,7 +59,7 @@
 - ビルド管理：Maven
 - 実行環境：Apache Tomcat 11
 - 画面：HTML、CSS、JavaScript
-- 開発ツール：Eclipse
+- 開発ツール：Eclipse2025
 
 ## 5. 工夫した点・動作確認
 
